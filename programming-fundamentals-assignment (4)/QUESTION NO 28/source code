@@ -1,0 +1,17 @@
+//write a program to input values into variables a, b and c.Compute the value of disc by using formula 
+//disc =b*b -4ac
+#include <iostream>
+using namespace std;
+int main (){
+    int a,b,c,disc;
+    cout <<"enter value of a :" <<endl;
+    cin >>a;
+    cout <<"enter value of b :" <<endl;
+    cin >>b;
+    cout <<"enter value of c :" <<endl;
+    cin >>c;
+    disc =b*b -4*a*c;
+    cout <<"the value of disc :" <<disc <<endl;
+    return 0;
+    
+}

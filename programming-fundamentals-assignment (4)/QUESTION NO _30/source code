@@ -1,0 +1,15 @@
+//write a program to test whether a given integer is odd or even using if structure.
+#include <iostream>
+using namespace std;
+int main (){
+    int number;
+    cout <<"enter a integer :";
+    cin >>number;
+    if(number % 2 == 0){
+        cout <<"the number is even." <<endl;
+    }
+    else{
+        cout <<"the number is odd." <<endl;
+    }
+    return 0;
+}
